@@ -19,6 +19,10 @@ Tailwind plugin fails in projects that do not install it):
 cp .prettierrc ./project/.prettierrc
 ```
 
+To format on save, also copy `.vscode/settings.json`: it sets Prettier as the formatter for
+the project, over any global formatter set per language. The editor needs the Prettier
+extension (`esbenp.prettier-vscode`).
+
 ## Requirements
 
 ```bash
