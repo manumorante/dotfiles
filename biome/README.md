@@ -13,6 +13,8 @@ Personal settings that differ from Biome defaults:
 
  Only activate the extension when a `biome.json` file is found in the project.
 
+Never set `biome.configurationPath` in user settings: it applies to every project. Set it only in the `.vscode/settings.json` of a project that needs it.
+
 
 ## Project Setup
 
